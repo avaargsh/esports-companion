@@ -260,7 +260,6 @@ func TestAuditPreservesCanonicalEnvelope(t *testing.T) {
 	}
 }
 
-
 func TestRecordAdmissionPreservesCanonicalDiffValues(t *testing.T) {
 	tx := &fakeAuditTx{}
 	repository, err := NewAuditRepository(tx)

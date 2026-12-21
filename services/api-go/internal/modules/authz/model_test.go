@@ -438,7 +438,6 @@ func TestDiffMatchesPythonBooleanNumericEquality(t *testing.T) {
 	}
 }
 
-
 func TestAuthorityAdmissionPayloadCanonicalizesNestedDiffValues(t *testing.T) {
 	admission := AuthorityAdmissionDecision{
 		AuthorityDigest:        "digest",
